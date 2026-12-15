@@ -1,21 +1,36 @@
 ## 👋 About Me
-Mechanical engineer building a career in data science and AI engineering. I'm working on data analysis projects with Python and SQL, learning machine learning, and especially interested in applying data and AI to engineering problems such as sensor and maintenance data. I'm looking for collaborators and feedback on my work.
-
+Mechanical engineer (B.Eng., UNITEN, CGPA 3.60; registered Graduate Engineer, Board of Engineers Malaysia) moving into data analytics and, later, AI engineering. I'm building my foundation in SQL and Python through hands-on projects, and I'm interested in applying data to engineering problems such as sensor and maintenance data. Open to remote data internships.
+ 
 ## 🔭 Currently Working On
-- Data analysis projects with Python, SQL, and pandas
-
+- Data Engineering and Analysis diploma (6-month part-time programme, started Nov 2026)
+- Next project: exploratory analysis of the cleaned World Layoffs dataset in SQL
+ 
 ## 🌱 Currently Learning
-- Statistics and probability, then machine learning with scikit-learn
-
+- SQL: joins, CTEs and window functions
+- Python for data analysis (pandas), then statistics and probability
+- Machine learning with scikit-learn (later)
+ 
 ## 🤝 Looking For
 - Feedback and code reviews on my projects
-- Collaborators for data analysis and machine learning projects
-
+- Remote data analytics internship opportunities
+- Collaborators on beginner-friendly data projects
+ 
 ## 💻 Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+ 
+**Engineering background:** SolidWorks, AutoCAD (2D), ANSYS (intro), C++ and Arduino, Siemens PLC basics
+ 
 ## 📂 Projects
-Coming soon: my first data analysis project (SQL + pandas).
-
+| Project | What it shows | Tools |
+|---|---|---|
+| [World Layoffs: Data Cleaning](https://github.com/mohammedamher/world-layoffs-data-cleaning-sql) | Cleaned 2,361 raw rows to 1,991: removed 22 duplicates, standardized text and dates, handled NULLs, validated results | MySQL, CTEs, window functions |
+| World Layoffs: Exploratory Analysis | _Coming soon_ | MySQL |
+ 
+## 🎓 Certifications
+- Python, Codédex ("The Legend of Python"), Oct 2026
+- Siemens PLC, RealPars
+- Graduate Engineer, Board of Engineers Malaysia
+ 
 ## 🌐 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammedamher) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:meedo13amher@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammedamher) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammedamher13@gmail.com)
+ 

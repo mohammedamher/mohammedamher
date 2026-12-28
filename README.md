@@ -24,6 +24,7 @@ Mechanical engineer (B.Eng., UNITEN, CGPA 3.60; registered Graduate Engineer, Bo
 | Project | What it shows | Tools |
 |---|---|---|
 | [World Layoffs: Data Cleaning](https://github.com/mohammedamher/world-layoffs-data-cleaning-sql) | Cleaned 2,361 raw rows to 1,991: removed 22 duplicates, standardized text and dates, handled NULLs, validated results | MySQL, CTEs, window functions |
+| [Bike Sales Dashboard](https://github.com/mohammedamher/excel-bike-sales-dashboard) | Guided project: cleaned 1,026 raw rows to 1,000, analyzed bike purchases by income, commute and age, and built an interactive dashboard | Excel, pivot tables, pivot charts, slicers |
 | World Layoffs: Exploratory Analysis | _Coming soon_ | MySQL |
  
 ## 🎓 Certifications
